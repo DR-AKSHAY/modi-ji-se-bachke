@@ -1,0 +1,14 @@
+body{margin:0;overflow:hidden;background:#000;color:#fff;font:600 16px 'Segoe UI',Arial,sans-serif;touch-action:none}
+canvas{display:block}
+#hud{position:fixed;inset:12px 12px auto;display:flex;justify-content:space-between;align-items:start}
+#hud[hidden],#screen:empty{display:none}
+#stats{background:#1b1464d9;border:3px solid #ffb000;border-radius:12px;padding:8px 14px;white-space:pre-line}
+#screen{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:10px;background:#120d45cc;text-align:center;overflow:auto;padding:16px}
+h1{margin:0;font:900 clamp(36px,9vw,76px) Impact,'Arial Black',sans-serif;color:#ffb000;text-shadow:4px 4px 0 #d4145a}
+p{margin:0;max-width:34em;white-space:pre-line}
+button{font:inherit;color:#1b1464;background:#ffb000;border:0;border-bottom:4px solid #d4145a;border-radius:10px;padding:10px 22px;min-width:120px;cursor:pointer}
+label{display:flex;gap:10px;width:260px;justify-content:space-between}
+#side{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+#power{width:min(220px,45vw);background:#1b1464d9;border:3px solid #ffb000;border-radius:12px;padding:8px 12px}
+#power i{display:block;height:14px;margin-top:4px;background:#0008;border-radius:7px;overflow:hidden}
+#power b{display:block;height:100%;transition:width .25s}
